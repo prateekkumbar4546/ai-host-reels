@@ -246,6 +246,20 @@ secrets or real Soul IDs) and
 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Issues labelled
 `good first issue` are small and scoped.
 
+## Citation
+
+If you use this software, please cite it:
+
+```bibtex
+@software{aihostreels2026,
+  author = {Kumbar, Prateek Kumar},
+  title = {AI Host Reels},
+  version = {0.1.0},
+  year = {2026},
+  url = {https://github.com/prateekkumbar4546/ai-host-reels}
+}
+```
+
 ## License
 
 MIT, see [LICENSE](LICENSE).

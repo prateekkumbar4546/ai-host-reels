@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "AI Host Reels"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Kumbar
+    given-names: Prateek Kumar
+abstract: "A dry-run planner for testing AI-host short-form video batches before spending anything on generation."
+version: 0.1.0
+repository-code: "https://github.com/prateekkumbar4546/ai-host-reels"
+url: "https://github.com/prateekkumbar4546/ai-host-reels"
+license: MIT
