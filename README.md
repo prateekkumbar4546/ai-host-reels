@@ -1,4 +1,4 @@
-# AI Host Reels
+# AI Host Reels: dry-run planner and cost calculator for AI-host video
 
 A dry-run planner for testing AI-host short-form video batches before
 you spend anything on generation.
