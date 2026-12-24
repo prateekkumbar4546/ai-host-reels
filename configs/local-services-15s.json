@@ -1,0 +1,126 @@
+{
+  "batch_name": "local-services-bike-repair",
+  "defaults": {
+    "actions_per_clip": 2,
+    "aspect_ratio": "9:16",
+    "camera_move": "slow push-in",
+    "duration_seconds": 15,
+    "model": "Magi-2",
+    "resolution": "1080p",
+    "sound": true
+  },
+  "hooks": [
+    {
+      "actions": [
+        "turns the pedal",
+        "points to the card"
+      ],
+      "archetype": "contrarian claim",
+      "camera_move": "slow push-in",
+      "cta": "Save these three clues.",
+      "hook_line": "A squeak alone cannot tell us which part to replace.",
+      "host_line": "Tell us when you hear it. Pedaling, braking and coasting give us different starting points for an inspection.",
+      "reel": 1,
+      "visual": "A bicycle on a stand beside a service card"
+    },
+    {
+      "actions": [
+        "fans out the cards",
+        "sets them on the bench"
+      ],
+      "archetype": "number / result",
+      "camera_move": "slow push-in",
+      "cta": "Include those details in your booking request.",
+      "hook_line": "Three details help us plan your appointment.",
+      "host_line": "Tell us the bike type, what changed and when you need it back. We can then discuss the right appointment.",
+      "reel": 2,
+      "visual": "Three illustrated cards on a workbench"
+    },
+    {
+      "actions": [
+        "holds up the key",
+        "sets it beside the helmet"
+      ],
+      "archetype": "mistake",
+      "camera_move": "static with slight tilt up",
+      "cta": "Add the key to your drop-off checklist.",
+      "hook_line": "Forgot the key for your wheel lock?",
+      "host_line": "If a locked wheel needs to come off, we need its key. Put it beside your helmet before you leave home.",
+      "reel": 3,
+      "visual": "A helmet and a small key on the counter"
+    },
+    {
+      "actions": [
+        "points to the hinge",
+        "holds up a phone"
+      ],
+      "archetype": "question",
+      "camera_move": "slow dolly right",
+      "cta": "Ask about your model.",
+      "hook_line": "Can you bring a folding bike?",
+      "host_line": "Send us the model and a photo of the hinge before booking. We can check which parts and tools the job might need.",
+      "reel": 4,
+      "visual": "A folded bicycle at the workshop entrance"
+    },
+    {
+      "actions": [
+        "draws a circle around the crank",
+        "lifts the clipboard"
+      ],
+      "archetype": "story",
+      "camera_move": "slow push-in",
+      "cta": "Show us where you hear the noise.",
+      "hook_line": "This repair started with a sketch.",
+      "host_line": "Imagine a rider who hears a click once per turn. A circle on a simple bike drawing helps us understand where to look.",
+      "reel": 5,
+      "visual": "A paper bicycle diagram on a clipboard"
+    },
+    {
+      "actions": [
+        "points to the parts row",
+        "moves to the labor row"
+      ],
+      "archetype": "demo",
+      "camera_move": "static",
+      "cta": "Ask for an itemized estimate.",
+      "hook_line": "Here is how to read our estimate.",
+      "host_line": "This sample lists parts on one line and labor on another. Ask us to explain any unfamiliar item before approving the work.",
+      "reel": 6,
+      "visual": "A sample estimate with two highlighted rows"
+    },
+    {
+      "actions": [
+        "lifts the checklist",
+        "indicates the boxed chain"
+      ],
+      "archetype": "myth-bust",
+      "camera_move": "slow push-in",
+      "cta": "Check what your service includes.",
+      "hook_line": "Does every tune-up include new parts?",
+      "host_line": "Our example tune-up covers inspection and adjustment. Replacement parts are quoted separately so you can decide before work starts.",
+      "reel": 7,
+      "visual": "A service checklist beside a boxed bicycle chain"
+    },
+    {
+      "actions": [
+        "turns the calendar page",
+        "points to an open date"
+      ],
+      "archetype": "prediction",
+      "camera_move": "slow crane up",
+      "cta": "Request a service date.",
+      "hook_line": "Planning a spring ride? Expect a busier workshop.",
+      "host_line": "When the weather warms up, appointment slots can fill faster. Ask about availability before you set your ride date.",
+      "reel": 8,
+      "visual": "A paper calendar beside a bicycle bell"
+    }
+  ],
+  "host": {
+    "name": "Sam",
+    "description": "Adult bicycle mechanic in a blue apron at a tidy workshop counter",
+    "voice_note": "Warm, conversational delivery",
+    "soul_id": null
+  },
+  "niche": "Neighborhood bicycle repair and booking",
+  "note": "Fictional workshop example. Replace the services and booking process with your own before use."
+}
